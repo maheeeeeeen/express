@@ -82,7 +82,7 @@ let DeleteUser = (req, res) => {
 };
 
 // update
-let UpdateUser = (req, res) => {
+let updateUser = (req, res) => {
   try {
     const id = req.params.id;
     let user = req.body;
@@ -117,7 +117,7 @@ let userController = {
   UserBySearch,  
   AddUser,
   DeleteUser,
-  UpdateUser,
+  updateUser,
 };
 
 export default userController;
